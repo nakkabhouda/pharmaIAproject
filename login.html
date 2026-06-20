@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Pharmacie IA - Login</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+/* RESET */
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Inter',sans-serif;
+}
+
+/* BODY (SANS FLOU EXCESSIF) */
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+
+/* PHARMACIE BACKGROUND CLEAN */
+background:
+linear-gradient(135deg, rgba(255,255,255,0.75), rgba(236,254,255,0.75)),
+url("https://images.unsplash.com/photo-1584362917165-526a968579e8?auto=format&fit=crop&w=2000&q=80");
+
+background-size:cover;
+background-position:center;
+background-attachment:fixed;
+
+overflow:hidden;
+}
+
+/* léger mouvement subtil */
+body::before{
+content:"";
+position:fixed;
+inset:0;
+background:radial-gradient(circle at top,#d1fff7,transparent 60%);
+opacity:0.5;
+pointer-events:none;
+}
+
+/* LOGIN BOX (STYLE DASHBOARD CARD) */
+.login-box{
+width:420px;
+padding:35px;
+
+background:rgba(255,255,255,0.85);
+backdrop-filter:blur(10px);
+
+border-radius:18px;
+
+box-shadow:0 15px 35px rgba(0,0,0,0.08);
+border:1px solid rgba(0,0,0,0.05);
+
+text-align:center;
+
+animation:fadeIn 0.8s ease;
+}
+
+/* ANIMATION */
+@keyframes fadeIn{
+from{opacity:0;transform:translateY(20px);}
+to{opacity:1;transform:translateY(0);}
+}
+
+/* TITRE */
+.login-box h1{
+color:#0f766e;
+font-size:26px;
+margin-bottom:6px;
+}
+
+.login-box p{
+color:#6b7280;
+font-size:13px;
+margin-bottom:20px;
+}
+
+/* INPUTS (STYLE DASHBOARD) */
+input{
+width:100%;
+padding:12px;
+margin:10px 0;
+
+border-radius:10px;
+border:1px solid #e5e7eb;
+
+font-size:14px;
+
+transition:0.2s;
+}
+
+input:focus{
+outline:none;
+border-color:#14b8a6;
+box-shadow:0 0 8px rgba(20,184,166,0.25);
+}
+
+/* BUTTON DASHBOARD STYLE */
+button{
+width:100%;
+padding:12px;
+
+border:none;
+border-radius:10px;
+
+background:linear-gradient(135deg,#0f766e,#14b8a6);
+color:white;
+
+font-weight:600;
+
+cursor:pointer;
+transition:0.25s;
+}
+
+button:hover{
+transform:translateY(-2px);
+box-shadow:0 10px 20px rgba(20,184,166,0.25);
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="login-box">
+
+<h1>💊 Pharmacie IA</h1>
+<p>Gestion intelligente des stocks</p>
+
+<form method="POST">
+
+<input type="text" name="username" placeholder="Nom utilisateur" required>
+
+<input type="password" name="password" placeholder="Mot de passe" required>
+
+<button type="submit">Connexion</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
